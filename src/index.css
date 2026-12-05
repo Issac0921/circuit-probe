@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* 实验台仪器风格：颜色只用于语义
+   绿=已确认，黄=待确认，红=错误，蓝=探针 */
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #f3f4f1;
+  color: #1c2321;
+  font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  font-size: 13px;
+}
+
+.font-mono,
+input,
+select {
+  font-family: "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+}
